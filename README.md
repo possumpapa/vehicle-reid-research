@@ -11,3 +11,9 @@ Through structured evaluation criteria and empirical testing, we aim to identify
 effective for ReID of vehicles. The final report will present comparative results, highlight the most beneficial
 methods, and offer recommendations to guide future advancements in vehicle ReID research and real-world
 intelligent transportation applications.
+
+CONTACT
+Adam Barnett
+adammacb89@gmail.com
+https://www.linkedin.com/in/barnettadam/
+https://www.sudodaddy.com
